@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Web Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="left-top">
+            <a href="#recently">
+                <div class="logo">Spotify</div>
+                <div class="icon home-icon">⌂</div>
+            </a>
+            <input class="search" placeholder="Search songs, artists, albums">
+            <button class="search-btn" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="10"></circle>
+                    <line x1="31" y1="31" x2="19.65" y2="19.65"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div class="right-top">
+            <div class="pill">Explore Premium</div>
+            <div class="icon">🔔</div>
+            <div class="icon">👤</div>
+        </div>
+    </div>
+    <div class="secondbar">
+        <div class="tag">All</div>
+        <div class="tag">Music</div>
+        <div class="tag">Podcast</div>
+    </div>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Your Library</h2>
+            <div class="library-item">
+                <div class="lib-img" style="background-image:url('spotify-image/liked.jpg')">
+                </div>
+                <div class="lib-text"><span>Liked Songs</span><span>Playlist</span></div>
+            </div>
+            <a href="#recently">
+                <div class="library-item">
+                    <div class="lib-img" style="background-image:url('spotify-image/like\ me\ better.jpg')"></div>
+                    <div class="lib-text"><span>Recently Played</span><span>Playlist</span></div>
+                </div>
+            </a>
+            <a href="#recommended">
+                <div class="library-item">
+                    <div class="lib-img" style="background-image:url('spotify-image/closer.jpg')"></div>
+                    <div class="lib-text"><span>Recommended for today</span><span>Mix</span></div>
+                </div>
+            </a>
+            <a href="#top-hit">
+                <div class="library-item">
+                    <div class="lib-img" style="background-image:url('spotify-image/tere\ liye.jpg')"></div>
+                    <div class="lib-text"><span>Top Hits </span><span>Playlist</span></div>
+                </div>
+            </a>
+            <a href="#popular">
+                <div class="library-item">
+                    <div class="lib-img" style="background-image:url('spotify-image/hot\ pink.jpg')"></div>
+                    <div class="lib-text"><span>Popular albums & singles</span><span>Playlist</span></div>
+                </div>
+            </a>
+            <a href="#albums-like">
+                <div class="library-item">
+                    <div class="lib-img" style="background-image:url('spotify-image/kabir.jpg')"></div>
+                    <div class="lib-text"><span></span>Albums you like<span>Playlist</span></div>
+                </div>
+            </a>
+            <a href="#kishore-kumar">
+                <div class="library-item">
+                    <div class="lib-img" style="background-image:url('spotify-image/Kishore-Kumar.jpg')"></div>
+                    <div class="lib-text"><span>Kishore Kumar</span><span>Collection</span></div>
+                </div>
+            </a>
+            
+        </div>
+
+        <div class="main">
+            <div class=".scroll-section " id="recently">
+                <h2>Recents</h2>
+                <div class="cards">
+                    <!-- data-src: path to your audio file. data-title & data-artist: shown in player bar -->
+                    <div class="card" data-src="spotify clone audio/kala-chashma.mp3" data-title="Kala Chashma"
+                        data-artist="Amar Arshi">
+                        <div class="cover" style="background:url('spotify-image/kala.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Kala Chashma</h3>
+                        <p>Album . Amar Arshi</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/party-song.mp3" data-title="Party Songs"
+                        data-artist="Shashank Savita">
+                        <div class="cover" style="background:url('spotify-image/kukkud.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Party Songs</h3>
+                        <p>Playlist . Shashank savita</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/kk-zara-sa.mp3" data-title="KK Songs"
+                        data-artist="Shashank Savita">
+                        <div class="cover" style="background:url('spotify-image/KK.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>KK Songs</h3>
+                        <p>Playlist . Shashank savita</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/i-like-me-better.mp3" data-title="I Like Me Better"
+                        data-artist="Lauv">
+                        <div class="cover" style="background:url('spotify-image/like\ me\ better.jpg') center/cover">
+                        </div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>I Like Me Better</h3>
+                        <p>Album . I met you when I was 18.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class=".scroll-section " id="recommended">
+                <h2>Recommended for today</h2>
+                <div class="cards">
+                    <div class="card" data-src="spotify clone audio/ove-me-like-you-do.mp3"
+                        data-title="Love Me Like You Do" data-artist="Ellie Goulding">
+                        <div class="cover" style="background:url('spotify-image/love\ me\ like.jpg') center/cover">
+                        </div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Love Me Like You Do</h3>
+                        <p>Single . Fifty Shades of Grey</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/closer.mp3" data-title="Closer"
+                        data-artist="The Chainsmokers">
+                        <div class="cover" style="background:url('spotify-image/closer.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Closer</h3>
+                        <p>Single . The Chainsmokers</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/tujhe-sochta-hoon.mp3"
+                        data-title="Tujhe Sochta Hoon" data-artist="KK">
+                        <div class="cover" style="background:url('spotify-image/tujhe\ sochta\ hu.jpg') center/cover">
+                        </div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Tujhe Sochta Hoon</h3>
+                        <p>Single . KK</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/jannatein-kahan.mp3" data-title="Jannatein Kahan"
+                        data-artist="KK">
+                        <div class="cover" style="background:url('spotify-image/jannatein.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Jannatein Kahan</h3>
+                        <p>Single . KK</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class=".scroll-section " id="albums-like">
+                <h2>Albums featuring songs you like</h2>
+                <div class="cards">
+                    <div class="card" data-src="spotify clone audio/yeh-jawaani-hai-deewani.mp3"
+                        data-title="Yeh Jawani Hai Diwani" data-artist="Pritam">
+                        <div class="cover" style="background:url('spotify-image/ye\ jawani.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Yeh Jawani Hai Diwani</h3>
+                        <p>Pritam</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/karan-aujla.mp3" data-title="Making Memories"
+                        data-artist="Karan Aujla">
+                        <div class="cover" style="background:url('spotify-image/karan.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Making Memories</h3>
+                        <p>Ikky and Karan Aujla</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/jab-we-met.mp3" data-title="Jab We Met"
+                        data-artist="Pritam">
+                        <div class="cover" style="background:url('spotify-image/KK.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>The Jab We Met</h3>
+                        <p>Pritam, Sandesh Shandilya</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/kabir-singh.mp3" data-title="Kabir Singh"
+                        data-artist="Sachet-Parampara">
+                        <div class="cover" style="background:url('spotify-image/kabir.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Kabir Singh</h3>
+                        <p>Sachet-Parampara, Vishal Mishra</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class=".scroll-section " id="popular">
+                <h2>Popular albums &amp; singles</h2>
+                <div class="cards">
+                    <div class="card" data-src="spotify clone audio/dl91.mp3" data-title="DL91 FM"
+                        data-artist="Seedhe Maut">
+                        <div class="cover" style="background:url('spotify-image/dl91.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>DL91 FM</h3>
+                        <p>Album . Seedhe Maut</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/hot-pink.mp3" data-title="Hot Pink"
+                        data-artist="Doja Cat">
+                        <div class="cover" style="background:url('spotify-image/hot\ pink.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Hot Pink</h3>
+                        <p>Album . Doja Cat, 2019</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/dalli.mp3" data-title="DALLI" data-artist="Bhaskar">
+                        <div class="cover" style="background:url('spotify-image/dalli.webp') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>DALLI</h3>
+                        <p>Album . Bhaskar, 2025</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/planet-her.mp3" data-title="Planet Her"
+                        data-artist="Doja Cat">
+                        <div class="cover" style="background:url('spotify-image/planet.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Planet Her</h3>
+                        <p>Album . Doja Cat, 2019</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="top-hit" class=".scroll-section">
+                <h2>Top Hits </h2>
+                <div class="cards">
+                    <div class="card" data-src="spotify clone audio/tere-bin.mp3" data-title="Tere Bin"
+                        data-artist="Atif Aslam">
+                        <div class="cover" style="background:url('spotify-image/tere-bin-chords.png') center/cover">
+                        </div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Tere Bin</h3>
+                        <p>Artist . Atif Aslam</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/tum-mile.mp3" data-title="Tum Mile"
+                        data-artist="Pritam">
+                        <div class="cover" style="background:url('spotify-image/Tum-Mile-.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Tum Mile</h3>
+                        <p>Album . Pritam, Neeraj Shridhar</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/tere-liye.mp3" data-title="Tere Liye"
+                        data-artist="Atif Aslam">
+                        <div class="cover" style="background:url('spotify-image/tere\ liye.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Tere Liye</h3>
+                        <p>Atif Aslam, Shreya Ghoshal</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/pehli-dafa.mp3" data-title="Pehli Dafa"
+                        data-artist="Atif Aslam">
+                        <div class="cover" style="background:url('spotify-image/pahli\ dafa.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Pehli Dafa</h3>
+                        <p>Artist . Atif Aslam</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="kishore-kumar" class=".scroll-section">
+                <h2>Kishore Kumar</h2>
+                <div class="cards">
+                    <div class="card" data-src="spotify clone audio/tere-jaisa-yaar-kahan.mp3"
+                        data-title="Tere Jaisa Yaar Kahan" data-artist="Kishore Kumar">
+                        <div class="cover" style="background:url('spotify-image/jahan\ teri\ yeh.jpg') center/cover">
+                        </div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Tere Jaisa Yaar Kahan</h3>
+                        <p>Artist . Kishore Kumar</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/neele-neele-ambar-par.mp3"
+                        data-title="Neele Neele Ambar Par" data-artist="Kishore Kumar">
+                        <div class="cover" style="background:url('spotify-image/neele\ neele.webp') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Neele Neele Ambar Par</h3>
+                        <p>Artist . Kishore Kumar</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/pal-pal-dil-ke-paas.mp3"
+                        data-title="Pal Pal Dil Ke Paas" data-artist="Kishore Kumar">
+                        <div class="cover" style="background:url('spotify-image/pal\ pal.jpg') center/cover"></div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Pal Pal Dil Ke Paas</h3>
+                        <p>Artist . Kishore Kumar</p>
+                    </div>
+                    <div class="card" data-src="spotify clone audio/kaalia-jahan-teri-yeh-nazar-hai.mp3"
+                        data-title="Jahan Teri Yeh Nazar Hai" data-artist="Kishore Kumar">
+                        <div class="cover" style="background:url('spotify-image/jahan\ teri\ yeh.jpg') center/cover">
+                        </div>
+                        <div class="play-overlay">
+                            <div class="play-btn-icon">▶</div>
+                        </div>
+                        <h3>Jahan Teri Yeh Nazar Hai</h3>
+                        <p>Artist . Kishore Kumar</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Jobs</a>
+                        <a href="#">For the Record</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Communities</h4>
+                        <a href="#">For Artists</a>
+                        <a href="#">Developers</a>
+                        <a href="#">Advertising</a>
+                        <a href="#">Investors</a>
+                        <a href="#">Vendors</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Useful links</h4>
+                        <a href="#">Support</a>
+                        <a href="#">Free Mobile App</a>
+                        <a href="#">Popular by Country</a>
+                        <a href="#">Import your music</a>
+                        <a href="#">Spotify Plans</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Plans</h4>
+                        <a href="#">Premium Lite</a>
+                        <a href="#">Premium Standard</a>
+                        <a href="#">Premium Platinum</a>
+                        <a href="#">Premium Student</a>
+                        <a href="#">Spotify Free</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <a href="#">Safety &amp; Privacy Center</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">About Ads</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">© 2026 Spotify AB</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Real audio element (hidden) -->
+    <audio id="audio-player"></audio>
+
+    <div class="player">
+        <div class="song-info">
+            <span id="song-title">No song selected</span>
+            <span id="song-artist">—</span>
+        </div>
+        <div class="controls">
+            <button onclick="togglePlay()" id="btn">Play</button>
+            <div class="progress" onclick="seekAudio(event)" title="Click to seek">
+                <div class="bar" id="bar"></div>
+            </div>
+            <span id="time-display">0:00 / 0:00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
